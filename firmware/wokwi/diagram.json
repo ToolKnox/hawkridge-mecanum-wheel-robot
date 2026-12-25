@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "author": "Hawkridge",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "vbat",
+      "top": 40,
+      "left": -220,
+      "attrs": {
+        "value": "534"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_F_AIN1",
+      "top": -260,
+      "left": 260,
+      "attrs": {
+        "color": "blue",
+        "label": "F_AIN1"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_F_AIN2",
+      "top": -218,
+      "left": 330,
+      "attrs": {
+        "color": "red",
+        "label": "F_AIN2"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_F_PWMA",
+      "top": -176,
+      "left": 260,
+      "attrs": {
+        "color": "green",
+        "label": "F_PWMA"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_F_BIN1",
+      "top": -134,
+      "left": 330,
+      "attrs": {
+        "color": "blue",
+        "label": "F_BIN1"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_R_PWMA",
+      "top": -92,
+      "left": 260,
+      "attrs": {
+        "color": "green",
+        "label": "R_PWMA"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_R_BIN1",
+      "top": -50,
+      "left": 330,
+      "attrs": {
+        "color": "blue",
+        "label": "R_BIN1"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_R_BIN2",
+      "top": -8,
+      "left": 260,
+      "attrs": {
+        "color": "red",
+        "label": "R_BIN2"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_R_PWMB",
+      "top": 34,
+      "left": 330,
+      "attrs": {
+        "color": "green",
+        "label": "R_PWMB"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_STBY",
+      "top": 76,
+      "left": 260,
+      "attrs": {
+        "color": "white",
+        "label": "STBY"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_F_BIN2",
+      "top": 118,
+      "left": 330,
+      "attrs": {
+        "color": "red",
+        "label": "F_BIN2"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_F_PWMB",
+      "top": 160,
+      "left": 260,
+      "attrs": {
+        "color": "green",
+        "label": "F_PWMB"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_R_AIN1",
+      "top": 202,
+      "left": 330,
+      "attrs": {
+        "color": "blue",
+        "label": "R_AIN1"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_R_AIN2",
+      "top": 244,
+      "left": 260,
+      "attrs": {
+        "color": "red",
+        "label": "R_AIN2"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "vbat:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "vbat:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "vbat:SIG",
+      "esp:1",
+      "orange",
+      []
+    ],
+    [
+      "led_F_AIN1:A",
+      "esp:4",
+      "green",
+      []
+    ],
+    [
+      "led_F_AIN1:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led_F_AIN2:A",
+      "esp:5",
+      "green",
+      []
+    ],
+    [
+      "led_F_AIN2:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led_F_PWMA:A",
+      "esp:6",
+      "green",
+      []
+    ],
+    [
+      "led_F_PWMA:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led_F_BIN1:A",
+      "esp:7",
+      "green",
+      []
+    ],
+    [
+      "led_F_BIN1:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led_R_PWMA:A",
+      "esp:8",
+      "green",
+      []
+    ],
+    [
+      "led_R_PWMA:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led_R_BIN1:A",
+      "esp:9",
+      "green",
+      []
+    ],
+    [
+      "led_R_BIN1:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led_R_BIN2:A",
+      "esp:10",
+      "green",
+      []
+    ],
+    [
+      "led_R_BIN2:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led_R_PWMB:A",
+      "esp:11",
+      "green",
+      []
+    ],
+    [
+      "led_R_PWMB:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led_STBY:A",
+      "esp:12",
+      "green",
+      []
+    ],
+    [
+      "led_STBY:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led_F_BIN2:A",
+      "esp:15",
+      "green",
+      []
+    ],
+    [
+      "led_F_BIN2:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led_F_PWMB:A",
+      "esp:16",
+      "green",
+      []
+    ],
+    [
+      "led_F_PWMB:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led_R_AIN1:A",
+      "esp:17",
+      "green",
+      []
+    ],
+    [
+      "led_R_AIN1:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "led_R_AIN2:A",
+      "esp:18",
+      "green",
+      []
+    ],
+    [
+      "led_R_AIN2:C",
+      "esp:GND.3",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

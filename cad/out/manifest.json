@@ -1,0 +1,38 @@
+{
+ "chassis": {
+  "stl": "out/stl/chassis.stl",
+  "step": "out/step/chassis.step",
+  "orientation": "deck top on the bed (upside down)",
+  "qty": 1,
+  "bbox": [
+   -64.4,
+   -95.0,
+   0.0,
+   64.4,
+   95.0,
+   31.0
+  ],
+  "volume_mm3": 91138.85,
+  "area_mm2": 65594.53
+ },
+ "bumper": {
+  "stl": "out/stl/bumper.stl",
+  "step": "out/step/bumper.step",
+  "orientation": "front face on the bed",
+  "qty": 2,
+  "bbox": [
+   -60.0,
+   -11.75,
+   -0.0,
+   60.0,
+   11.75,
+   18.0
+  ],
+  "volume_mm3": 11817.95,
+  "area_mm2": 9133.47
+ },
+ "_assembly": {
+  "step": "out/step/mecanum-wheel-robot-assembly.step",
+  "parts": 46
+ }
+}

@@ -1,0 +1,620 @@
+{
+ "ok": true,
+ "mutation": "",
+ "stl": {
+  "chassis": {
+   "triangles": 10852,
+   "vertices": 5392,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -64.4,
+    -95.0,
+    0.0,
+    64.4,
+    95.0,
+    31.0
+   ],
+   "cad_bbox": [
+    -64.4,
+    -95.0,
+    0.0,
+    64.4,
+    95.0,
+    31.0
+   ],
+   "bbox_max_dev": 0.0,
+   "ok": true
+  },
+  "bumper": {
+   "triangles": 1620,
+   "vertices": 808,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -60.0,
+    -11.75,
+    -0.0,
+    60.0,
+    11.75,
+    18.0
+   ],
+   "cad_bbox": [
+    -60.0,
+    -11.75,
+    -0.0,
+    60.0,
+    11.75,
+    18.0
+   ],
+   "bbox_max_dev": 0.0,
+   "ok": true
+  }
+ },
+ "interference": [
+  {
+   "a": "chassis",
+   "b": "insert_frontL",
+   "volume_mm3": 15.0419,
+   "declared": "heat-set insert melted into its pilot hole"
+  },
+  {
+   "a": "chassis",
+   "b": "insert_frontR",
+   "volume_mm3": 15.0419,
+   "declared": "heat-set insert melted into its pilot hole"
+  },
+  {
+   "a": "chassis",
+   "b": "insert_rearL",
+   "volume_mm3": 15.0419,
+   "declared": "heat-set insert melted into its pilot hole"
+  },
+  {
+   "a": "chassis",
+   "b": "insert_rearR",
+   "volume_mm3": 15.0419,
+   "declared": "heat-set insert melted into its pilot hole"
+  }
+ ],
+ "screws": [
+  {
+   "screw": "motor FL lo M3x25 button",
+   "size": "M3x25 ISO 7380",
+   "parts": {
+    "motor_FL": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "motor FL hi M3x25 button",
+   "size": "M3x25 ISO 7380",
+   "parts": {
+    "motor_FL": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "motor FR lo M3x25 button",
+   "size": "M3x25 ISO 7380",
+   "parts": {
+    "motor_FR": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "motor FR hi M3x25 button",
+   "size": "M3x25 ISO 7380",
+   "parts": {
+    "motor_FR": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "motor RL lo M3x25 button",
+   "size": "M3x25 ISO 7380",
+   "parts": {
+    "motor_RL": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "motor RL hi M3x25 button",
+   "size": "M3x25 ISO 7380",
+   "parts": {
+    "motor_RL": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "motor RR lo M3x25 button",
+   "size": "M3x25 ISO 7380",
+   "parts": {
+    "motor_RR": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "motor RR hi M3x25 button",
+   "size": "M3x25 ISO 7380",
+   "parts": {
+    "motor_RR": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "bumper front R M3x8",
+   "size": "M3x8 ISO 4762",
+   "parts": {
+    "bumper_front": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "bumper front L M3x8",
+   "size": "M3x8 ISO 4762",
+   "parts": {
+    "bumper_front": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "bumper rear R M3x8",
+   "size": "M3x8 ISO 4762",
+   "parts": {
+    "bumper_rear": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "bumper rear L M3x8",
+   "size": "M3x8 ISO 4762",
+   "parts": {
+    "bumper_rear": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  }
+ ],
+ "moving": {
+  "wheel_samples": 32,
+  "angle_step_deg": 5,
+  "sampled_period_deg": 40,
+  "wheel_collisions": [],
+  "wheel_envelope_min_distance": {
+   "FL": {
+    "chassis": 2.0,
+    "motor_FL": 2.8,
+    "screw_motor_FLlo": 1.15,
+    "screw_motor_FLhi": 1.15
+   },
+   "FR": {
+    "chassis": 2.0,
+    "motor_FR": 2.8,
+    "screw_motor_FRlo": 1.15,
+    "screw_motor_FRhi": 1.15
+   },
+   "RL": {
+    "chassis": 2.0,
+    "motor_RL": 2.8,
+    "screw_motor_RLlo": 1.15,
+    "screw_motor_RLhi": 1.15
+   },
+   "RR": {
+    "chassis": 2.0,
+    "motor_RR": 2.8,
+    "screw_motor_RRlo": 1.15,
+    "screw_motor_RRhi": 1.15
+   }
+  },
+  "shaft_min_distance": {
+   "FL": {
+    "chassis": 1.3
+   },
+   "FR": {
+    "chassis": 1.3
+   },
+   "RL": {
+    "chassis": 1.3
+   },
+   "RR": {
+    "chassis": 1.3,
+    "rocker": 6.4
+   }
+  }
+ },
+ "rollers": {
+  "pattern": {
+   "FL": {
+    "contact_axis_xy": [
+     0.707,
+     0.707
+    ],
+    "top_axis_xy": [
+     0.707,
+     -0.707
+    ],
+    "contact_roller_centre_z": 5.5
+   },
+   "FR": {
+    "contact_axis_xy": [
+     0.707,
+     -0.707
+    ],
+    "top_axis_xy": [
+     0.707,
+     0.707
+    ],
+    "contact_roller_centre_z": 5.5
+   },
+   "RL": {
+    "contact_axis_xy": [
+     0.707,
+     -0.707
+    ],
+    "top_axis_xy": [
+     0.707,
+     0.707
+    ],
+    "contact_roller_centre_z": 5.5
+   },
+   "RR": {
+    "contact_axis_xy": [
+     0.707,
+     0.707
+    ],
+    "top_axis_xy": [
+     0.707,
+     -0.707
+    ],
+    "contact_roller_centre_z": 5.5
+   }
+  },
+  "top_x_pattern": true,
+  "drive": {
+   "forward": {
+    "vx": 0.0,
+    "vy": 1.0,
+    "w_ccw": 0.0,
+    "residual": 0.0,
+    "ok": true
+   },
+   "strafe_right": {
+    "vx": 1.0,
+    "vy": -0.0,
+    "w_ccw": 0.0,
+    "residual": 0.0,
+    "ok": true
+   },
+   "turn_cw": {
+    "vx": 0.0,
+    "vy": 0.0,
+    "w_ccw": -0.006949,
+    "residual": 0.0,
+    "ok": true
+   }
+  }
+ },
+ "keep_outs": {
+  "dupont_row_0": [],
+  "dupont_row_1": [],
+  "battery_recess_mm": [
+   39.0,
+   73.0,
+   1.0
+  ],
+  "battery_range_ok": true,
+  "recess_seats": {
+   "driver_F": {
+    "inside": true,
+    "side_gaps": [
+     2.88,
+     2.88,
+     0.34,
+     0.34
+    ],
+    "z": 44.0
+   },
+   "driver_R": {
+    "inside": true,
+    "side_gaps": [
+     2.88,
+     2.88,
+     0.34,
+     0.34
+    ],
+    "z": 44.0
+   },
+   "buck": {
+    "inside": true,
+    "side_gaps": [
+     0.5,
+     0.5,
+     1.0,
+     1.0
+    ],
+    "z": 44.0
+   },
+   "battery": {
+    "inside": true,
+    "side_gaps": [
+     1.0,
+     1.0,
+     1.5,
+     1.5
+    ],
+    "z": 44.0
+   }
+  }
+ },
+ "envelope": {
+  "footprint_x": 194.8,
+  "footprint_y": 198.0,
+  "height": 65.0,
+  "ground_contacts": [
+   "wheel_FL",
+   "wheel_FR",
+   "wheel_RL",
+   "wheel_RR"
+  ],
+  "lowest_non_contact": {
+   "part": "chassis",
+   "z": 14.0
+  },
+  "ok": true,
+  "bed_fit_220": {
+   "chassis": true,
+   "bumper": true
+  }
+ },
+ "estimates": {
+  "settings": "PLA 1.24 g/cm3, 1.2 mm perimeters/skins, 30% infill, 8.0 mm3/s average; volume-based, no slicer on this host",
+  "parts": {
+   "chassis": {
+    "qty": 1,
+    "solid_cm3": 91.14,
+    "est_filament_g_each": 102.2,
+    "est_print_min_each": 172
+   },
+   "bumper": {
+    "qty": 2,
+    "solid_cm3": 11.82,
+    "est_filament_g_each": 13.9,
+    "est_print_min_each": 23
+   }
+  },
+  "printed_g": 130.0,
+  "total_mass_g": 611.6,
+  "com_mm": [
+   0.53,
+   -5.21,
+   37.54
+  ],
+  "com_margins_mm": [
+   81.37,
+   56.79
+  ],
+  "wheel_load_share": {
+   "FL": 0.227,
+   "FR": 0.231,
+   "RL": 0.269,
+   "RR": 0.273
+  }
+ },
+ "bed_contact": {
+  "chassis/cad": {
+   "bed_contact_mm2": 19171.5,
+   "largest_down_face": {
+    "z": 0.0,
+    "area_mm2": 19171.5,
+    "xy_bbox": [
+     -64.4,
+     -95.0,
+     64.4,
+     95.0
+    ]
+   },
+   "downward_faces_by_z": [
+    [
+     0.0,
+     19171.5
+    ],
+    [
+     1.0,
+     4166.0
+    ],
+    [
+     7.899,
+     0.8
+    ],
+    [
+     25.499,
+     0.8
+    ]
+   ],
+   "largest_is_full_extent": true,
+   "ok": true
+  },
+  "chassis/stl_file": {
+   "bed_contact_mm2": 19171.5,
+   "largest_down_face": {
+    "z": 0.0,
+    "area_mm2": 19171.5,
+    "xy_bbox": [
+     -64.4,
+     -95.0,
+     64.4,
+     95.0
+    ]
+   },
+   "downward_faces_by_z": [
+    [
+     0.0,
+     19171.5
+    ],
+    [
+     1.0,
+     4166.0
+    ],
+    [
+     7.899,
+     0.8
+    ],
+    [
+     25.499,
+     0.8
+    ]
+   ],
+   "largest_is_full_extent": true,
+   "ok": true
+  },
+  "bumper/cad": {
+   "bed_contact_mm2": 2812.3,
+   "largest_down_face": {
+    "z": 0.0,
+    "area_mm2": 2812.3,
+    "xy_bbox": [
+     -60.0,
+     -11.75,
+     60.0,
+     11.75
+    ]
+   },
+   "downward_faces_by_z": [
+    [
+     0.0,
+     2812.3
+    ],
+    [
+     14.699,
+     0.5
+    ]
+   ],
+   "largest_is_full_extent": true,
+   "ok": true
+  },
+  "bumper/stl_file": {
+   "bed_contact_mm2": 2812.3,
+   "largest_down_face": {
+    "z": 0.0,
+    "area_mm2": 2812.3,
+    "xy_bbox": [
+     -60.0,
+     -11.75,
+     60.0,
+     11.75
+    ]
+   },
+   "downward_faces_by_z": [
+    [
+     0.0,
+     2812.3
+    ],
+    [
+     14.699,
+     0.5
+    ]
+   ],
+   "largest_is_full_extent": true,
+   "ok": true
+  }
+ },
+ "failures": []
+}
