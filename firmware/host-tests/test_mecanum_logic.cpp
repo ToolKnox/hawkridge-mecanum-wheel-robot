@@ -170,7 +170,10 @@ static void test_ramp() {
   // rise time 0 -> 100 % at 300 %/s: 333 ms, within one 5 ms loop
   Sim s;
   s.cmd("set speed 100");
-  CHECK(s.arm() == std::string(s.r.token()));
+  {
+    std::string armed = s.arm();  // sequenced: arm() sets the token that is compared next
+    CHECK(armed == std::string(s.r.token()));
+  }
   int seq = 1;
   uint32_t t0 = s.now, reached = 0;
   for (int k = 0; k < 120 && !reached; k++) {
